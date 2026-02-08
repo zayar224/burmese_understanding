@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Checkpoints & Models (Large files)
+checkpoints/
+*.pt
+*.bin
+*.model
+*.vocab
+data/*.model
+data/*.vocab
+
+# OS specific
+.DS_Store
