@@ -7,6 +7,8 @@ class BurmeseTokenizer:
         self.model_prefix = model_prefix
         self.vocab_size = vocab_size
         self.sp = None
+        if os.path.exists(f"{model_prefix}.model"):
+            self.load()
 
     def train(self, input_files: List[str], user_defined_symbols: Optional[List[str]] = None):
         """
