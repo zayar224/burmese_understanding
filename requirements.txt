@@ -12,6 +12,9 @@ numpy<2.0.0
 beautifulsoup4>=4.12.0
 requests>=2.31.0
 datasets>=2.14.0
+pypdf>=3.0.0
+surya-ocr>=0.4.0
+# pymupdf and easyocr can be removed or kept as fallback, but focusing on surya
 
 # UI
 streamlit>=1.25.0
